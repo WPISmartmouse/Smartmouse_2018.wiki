@@ -15,11 +15,11 @@ Let's assume we want to perform a 90 degree turn at 0.6 m/s. The radius of that 
 
 The current control loop speed is 100Hz (0.01s) and our current ArcTurn speed is $0.75 * 0.6 = 0.5 m/s$. At that speed it takes $\frac{0.14137m}{0.5cm/s} = 0.28274s$ to complete the turn. This means we are getting $\frac{0.28274s}{0.01s} = 28.27$ updates during the turn! That's not as bad as I thought...
 
-If we ran at 1kHz and we want 100 updates, then we our turn time could be as short as 0.1 seconds, which means $\frac{0.14137s}{0.1s} = 1.4137m/s$!
+If we ran at 1kHz and we want 100 updates, then we our turn time could be as short as 0.1 seconds, which means $\frac{0.14137m}{0.1s} = 1.4137m/s$ is our maximum speed.
 
 ### Our Goal
 
-We estimate a 43 second solve will required the robot to drive at 90 cm/s (0.9m/s), and we want 100 updates during a 90 degree turn. 100 updates means our 90 degree arc would be 100 straight line segments, that's pretty accurate! Professor Onal also agreed that number is good enough. At 0.9 m/s, the turn would take 0.14137m / 0.9m/s = 0.15707s. Our control loop period must therefore be 0.0015707s, which is 636.6Hz. For sanity, let's round that up to 650Hz.
+Last year we drove at 60 cm/s, and we want to up that to 90 cm/s. We also want 100 updates during a 90 degree turn. 100 updates means our 90 degree arc would be 100 straight line segments, that's pretty accurate! Professor Onal also agreed that number is good enough. At 0.9 m/s, the turn would take $\frac{0.14137m}{0.9m/s} = 0.15707s$. Our control loop period must therefore be 0.0015707s, which is 636.6Hz. For sanity, let's round that up to 650Hz.
 
 *Our target control loop rate is 650Hz*.
 
@@ -36,14 +36,10 @@ This doesn't necessarily answer the question of how fast our PID controller shou
 
 **Total Time: †305.277 us**
 
-This means we could run at 1,0,000/305.277 = 3275.7Hz, or 3.275kHz?!?! But we're only running at 100Hz.
+This means we could run at $\frac{1,000,000}{305.277} = 3275.7Hz$, or 3.275kHz?!?! But we're only running at 100Hz. Our code is waiting/blocking and could be running way faster.
 
 †This is just the some of these measured times, which does not include a small amount of other code. There could be another ~10us of total loop time.
 
-
-## How fast do our sensors need to be?
-
-To get 650Hz, they mathematically need to take less than 1.5ms to read. Next we account for 200us of KC + 32us of scheduling + 7us of motors + 10us of other stuff. This sums to 249us. **Which means our sensors actually should take less than 1.2ms to read.**
 
 ## how high resolution do our encoders need to be?
 
@@ -81,17 +77,24 @@ In other words, it will take 100 *nanoseconds* per control loop to count our enc
 
 In other words, yes we can count encoder interrupts on the teensy and it won't matter at all.
 
+
+## How fast do our sensors need to be?
+
+To get 650Hz, they mathematically need to take less than 1.5ms to read. Next we account for 200us of KC + 32us of scheduling + 7us of motors + 10us of other stuff. This sums to 249us. **Which means our sensors actually should take less than 1.2ms to read.**
+
 ## Choosing Sensors
 
 In order to be able to read our sensors at 650Hz, we can't rely on any packaged sensors. They'll all just too slow to change. So we will use simple diode and phototransistors which are much faster. The biggest factor I think will be angle-of-half-sensitivity/intensity.
 
 IR Emitting Diodes:
+
 | Part Number | Wavelength | Half Angle | Datasheet |
 |-------------|------------|------------|-----------|
 | VSLY5850 | 850nm | 3 | https://www.vishay.com/docs/83160/vsly5850.pdf |
 | VSLY5940 | 940nm | 3 | https://www.vishay.com/docs/84240/vsly5940.pdf |
 
 IR Phototransistors:
+
 | Part Number | Wavelength | Half Angle | Datasheet |
 |-------------|------------|------------|-----------|
 | BPW77NB | 850nm | 10 | https://www.vishay.com/docs/81527/bpw77n.pdf |
