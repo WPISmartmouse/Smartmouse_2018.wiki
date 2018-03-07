@@ -13,9 +13,3 @@ Last year we drove at 60 cm/s, and we want to up that to 90 cm/s. We also want 1
 *Our target control loop rate is 650Hz*.
 
 This doesn't necessarily answer the question of how fast our PID controller should be. We need to experiment to see if faster PID control loop rate gives better response time and steady state error.
-
-## Other requirements we haven't figured out
-
- - how many rangefinders do we need
- - what is the worst case accuracy we can tolerate. How accurate do our range finders need to be.
-
