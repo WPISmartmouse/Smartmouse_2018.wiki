@@ -49,7 +49,7 @@ If we read the encoder every 1.5ms, and we are traveling 0.2m/s, given wheel rad
 
 Lets consider what would happen if we put it on the input shaft. We have a gear ratio of 50:1 (the input shaft spins 50 times faster than the output shaft). Solve the following for n: $\frac{0.00337rot \text{(output)}}{1cycle} \frac{50 rot \text{(input)}}{1rot \text{(output)}} \frac{n counts}{1rot} = 20\frac{\text{counts}}{\text{cycle}}$. If you solve this, n=119.
 
-** This means we would need an encoder with 119 CPR or more on the input shaft**
+**This means we would need an encoder with 119 CPR or more on the input shaft**
 
 Lets figure out how many interrupts will happen per second at 1m/s. $\frac{119counts}{1rot} \frac{10.9762rot}{1s} = 1.306\text{kHz}$ (interrupts per second).
 
