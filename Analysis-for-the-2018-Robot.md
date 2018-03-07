@@ -67,9 +67,9 @@ microseconds per count = 0.575us
 
 So, if we want use 14 bit output-shaft encoders at 0.9m/s how long per control loop will it take to count encoders?
 
-$$0.9m/s \frac{1rot}{2\pi0.0145m} \frac{1s}{650cycle} \frac{2^{14}count}{1rot} \frac{0.575us}{1count} = 0.107\frac{\text{us}}{\text{cycle}}$$
+$$0.9\frac{\text{m}}{\text{s}} \frac{1rot}{2\pi0.0145m} \frac{1s}{650\text{cycle}} \frac{2^{14}\text{count}}{1rot} \frac{0.575\mu s}{1\text{count}} = 127.26 \frac{\mu\text{s}}{\text{cycle}}$$
 
-In other words, it will take 100 *nanoseconds* per control loop to count our encoders at 90cm/s with 119 CPR encoders on the input shaft. In other words, yes we can count encoder interrupts on the teensy and it won't matter at all.
+In other words, it will take 127 microseconds per control loop to count our encoders at 90cm/s with 14 bit encoder on the output shaft. That is non-trivial but acceptable.
 
 ## How fast do our sensors need to be?
 
