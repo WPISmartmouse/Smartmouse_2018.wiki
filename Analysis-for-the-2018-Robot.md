@@ -53,7 +53,7 @@ Lets consider what would happen if we put it on the input shaft. We have a gear 
 
 Lets figure out how many interrupts will happen per second at 1m/s. $\frac{119counts}{1rot} \frac{10.9762rot}{1s} = 1.306\text{kHz}$ (interrupts per second).
 
-### Evaluating The AS5048A as our Encoder [http://ams.com/eng/Products/Magnetic-Position-Sensors/Angle-Position-On-Axis/AS5048A](datasheet)
+### Evaluating The AS5048A as our Encoder [datasheet](http://ams.com/eng/Products/Magnetic-Position-Sensors/Angle-Position-On-Axis/AS5048A)
 
 The AS5048A is a 14bit magnetic rotation position sensor. You mount the board a few millimeters from a 5mm dimaeter magnet, and you can read the position via SPI. We must first consider the error on the sensor, which according to the datasheet is 2.73LSB rms. Therefore, the number of ticks it can be off by at any given position is $2^{\sqrt{2.73}} = 3.14$ ticks. Out of a total $2^{14}=16384$ ticks, this error of 3.14 ticks is "negligible".
 
