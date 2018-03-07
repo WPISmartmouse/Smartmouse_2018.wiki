@@ -1,7 +1,5 @@
 # Analysis for the 2018 Robot
 
-$$x_{1,2} = \frac{-b \pm \sqrt{b^2-4ac}}{2b}.$$
-
 Our goal is to set up the design criteria to help us pick hardware and justify our design decisions.
 
 # Profiling & Other Analysis
@@ -10,7 +8,7 @@ Our goal is to set up the design criteria to help us pick hardware and justify o
 
 Control loop means the thing that computes desired wheel velocities, not the actual PID controller.
 
-Let's assume we want to perform a 90 degree turn at 0.6 m/s. The radius of that turn is 0.09m, so the arc length is 2*pi*0.09/4 = 0.14137m. This means it will take 0.14137m / 0.6m/s = 0.2356s to complete a turn. If we want to have 100 control update over the course of this turn, we need our control loop to have a period of 0.002356s, which is 425Hz.
+Let's assume we want to perform a 90 degree turn at 0.6 m/s. The radius of that turn is 0.09m, so the arc length is $\frac{2\pi0.09}{4} = 0.14137m$. This means it will take 0.14137m / 0.6m/s = 0.2356s to complete a turn. If we want to have 100 control update over the course of this turn, we need our control loop to have a period of 0.002356s, which is 425Hz.
 
 The current control loop speed is 100Hz (0.01s) and our current ArcTurn speed is 0.75 * 0.6 = 0.5 m/s. At that speed it takes 0.14137m / 0.5cm/s = 0.28274s to complete the turn. This means we are getting 0.28274/0.01 = 28.27 updates during the turn! That's not as bad as I thought...
 
