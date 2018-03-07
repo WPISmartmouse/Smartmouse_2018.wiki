@@ -1,8 +1,3 @@
-Our goal is to set up the design criteria to help us pick hardware and justify our design decisions.
-
-**Warning: You need the Github With Mathjax plugin to view these equations properly**
-https://chrome.google.com/webstore/detail/github-with-mathjax/ioemnmodlmafdkllaclgeombjnmnbima?hl=en
-
 ## How fast does our control loop need to be?
 
 Control loop means the thing that computes desired wheel velocities, not the actual PID controller.
