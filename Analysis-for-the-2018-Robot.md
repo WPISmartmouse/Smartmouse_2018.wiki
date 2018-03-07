@@ -43,15 +43,15 @@ This means we could run at $\frac{1,000,000}{305.277} = 3275.7Hz$, or 3.275kHz?!
 
 Let's set our constraints. We want to estimate our wheel velocity every 1.5ms (which we do because 650Hz). We want to be able to measure between 0.2m/s and 1m/s (0.2 is the will then be the slowest we are able to go), with less than 5% error.
 
-If we read the encoder every 1.5ms, and we are traveling 0.2m/s, given wheel radius of 0.0145m, then our rotational speed is $\frac{0.2m}{1s} \frac{1}{2\pi0.0145m} = 2.195$ rotations per second. If we want to measure this 650 times a second, that's $\frac{2.195rot}{1s} \frac{1s}{650cycle}=0.00337rot/cycle$. Here a cycle refers to a control loop update. If we have a 10 bit resolution encoder, then we have $\frac{0.00337rot}{1cycle} \frac{2^{10}counts}{1rot} = 3counts/cycle$. This is not enough, because being off by one count would mean 33% error in velocity estimate. Essentially, we want 20counts/cycle so that we have 5% error. Of course this error is less problematic at higher speeds (more counts). But to acheive 5% error at 20m/s we need 0.00337*2^n=20, so n=12.535, which rounds up to 13. We can then see what happens at 1m/s. At 1m/s we go $\frac{1}{1}\frac{1}{2\pi0.0145}=10.9762rot/s$, then $10.9762rot/s \frac{1s}{650cycle} = 0.0168865rot/cycle$, then $0.0168865rot/cycle \frac{2^{13}count}{1rotation}=138.33count/cycle$.
+If we read the encoder every 1.5ms, and we are traveling 0.2m/s, given wheel radius of 0.0145m, then our rotational speed is $\frac{0.2m}{1s} \frac{1}{2\pi0.0145m} = 2.195$ rotations per second. If we want to measure this 650 times a second, that's $\frac{2.195rot}{1s} \frac{1s}{650cycle}=0.00337rot/cycle$. Here a cycle refers to a control loop update. If we have a 10 bit resolution encoder, then we have $\frac{0.00337rot}{1cycle} \frac{2^{10}counts}{1rot} = 3counts/cycle$. This is not enough, because being off by one count would mean 33% error in velocity estimate. Essentially, we want 20counts/cycle so that we have 5% error. Of course this error is less problematic at higher speeds (more counts). But to acheive 5% error at 20m/s we need $0.00337*2^n=20$, so n=12.535, which rounds up to 13. We can then see what happens at 1m/s. At 1m/s we go $\frac{1}{1}\frac{1}{2\pi0.0145}=10.976rot/s$, then $10.976rot/s \frac{1s}{650cycle} = 0.0169rot/cycle$, then $0.0169rot/cycle \frac{2^{13}count}{1rotation}=138.33count/cycle$ which is a bit more than we need.
 
-**So, we need a 13 bit encoder on the output shaft if we want to be able to measure speeds within .2 and 1m/s at 650Hz with at most 5% error.**
+**So, we need a 13 bit encoder on the output shaft if we want to be able to measure speeds within 0.2 and 1m/s at 650Hz with at most 5% error.**
 
-Lets consider what would happen if we put it on the input shaft. We have a gear ratio of 50:1 (the input shaft spins 50 times faster than the output shaft). Solve the following for n: 0.00337rotations (output)/1cycle * 50 rotations(input)/1rotation(output) * n counts/1rotations = 20counts/cycle. If you solve this, n=119.
+Lets consider what would happen if we put it on the input shaft. We have a gear ratio of 50:1 (the input shaft spins 50 times faster than the output shaft). Solve the following for n: $\frac{0.00337rot \text{(output)}}{1cycle} \frac{50 rot \text{(input)}}{1rot \text{(output)}} \frac{n counts}{1rot} = 20counts/cycle$. If you solve this, n=119*.
 
-This means we need an encoder with 119 CPR or more.
+** This means we would need an encoder with 119 CPR or more on the input shaft**
 
-Lets figure out how many interrupts will happen per second at 1m/s. 119counts/1revolution * 10.9762rotation/1second = 1.306kHz (interrupts per second). If each interrupts take XXXXX microseconds, then ...
+Lets figure out how many interrupts will happen per second at 1m/s. $\frac{119counts}{1rot} \frac{10.9762rot}{1s} = 1.306kHz$ (interrupts per second).
 
 ### Evaluating The AS5048A as our Encoder
 
