@@ -3,8 +3,6 @@ Our goal is to set up the design criteria to help us pick hardware and justify o
 **Warning: You need the Github With Mathjax plugin to view these equations properly**
 https://chrome.google.com/webstore/detail/github-with-mathjax/ioemnmodlmafdkllaclgeombjnmnbima?hl=en
 
-# Profiling & Other Analysis
-
 ## How fast does our control loop need to be?
 
 Control loop means the thing that computes desired wheel velocities, not the actual PID controller.
@@ -22,22 +20,6 @@ Last year we drove at 60 cm/s, and we want to up that to 90 cm/s. We also want 1
 *Our target control loop rate is 650Hz*.
 
 This doesn't necessarily answer the question of how fast our PID controller should be. We need to experiment to see if faster PID control loop rate gives better response time and steady state error.
-
-### Profiling results
-
-|Key      | Average time (micros)|
-|---------|----------------------|
-|Schedule | 31.571               |
-|Sensors  | 79.741               |
-|KC       | 186.953              |
-|Motors   |  7.012               |
-
-**Total Time: †305.277 us**
-
-This means we could run at $\frac{1,000,000}{305.277} = 3275.7\text{Hz}$, or 3.275kHz?!?! But we're only running at 100Hz. Our code is waiting/blocking and could be running way faster.
-
-†This is just the some of these measured times, which does not include a small amount of other code. There could be another ~10us of total loop time.
-
 
 ## how high resolution do our encoders need to be?
 
