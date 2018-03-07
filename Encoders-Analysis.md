@@ -12,9 +12,8 @@ Lets consider what would happen if we put it on the input shaft. We have a gear 
 
 Lets figure out how many interrupts will happen per second at 1m/s. $\frac{119counts}{1rot} \frac{10.9762rot}{1s} = 1.306\text{kHz}$ (interrupts per second).
 
-### Evaluating The AS5048A as our Encoder [datasheet](http://ams.com/eng/Products/Magnetic-Position-Sensors/Angle-Position-On-Axis/AS5048A)
 
-The AS5048A is a 14bit magnetic rotation position sensor. You mount the board a few millimeters from a 5mm dimaeter magnet, and you can read the position via SPI. We must first consider the error on the sensor, which according to the datasheet is 2.73LSB rms. Therefore, the number of ticks it can be off by at any given position is $2^{\sqrt{2.73}} = 3.14$ ticks. Out of a total $2^{14}=16384$ ticks, this error of 3.14 ticks is "negligible".
+
 
 ## Profiling encoder counts
 
@@ -29,3 +28,12 @@ So, if we want use 14 bit output-shaft encoders at 0.9m/s how long per control l
 $$0.9\frac{\text{m}}{\text{s}} \frac{1rot}{2\pi0.0145m} \frac{1s}{650\text{cycle}} \frac{2^{14}\text{count}}{1rot} \frac{0.575\mu s}{1\text{count}} = 127.26 \frac{\mu\text{s}}{\text{cycle}}$$
 
 In other words, it will take 127 microseconds per control loop to count our encoders at 90cm/s with 14 bit encoder on the output shaft. That is non-trivial but acceptable.
+
+
+
+
+### Evaluating The AS5048A as our Encoder [datasheet](http://ams.com/eng/Products/Magnetic-Position-Sensors/Angle-Position-On-Axis/AS5048A)
+
+The AS5048A is a 14bit magnetic rotation position sensor. You mount the board a few millimeters from a 5mm dimaeter magnet, and you can read the position via SPI. We must first consider the error on the sensor, which according to the datasheet is 2.73LSB rms. Therefore, the number of ticks it can be off by at any given position is $2^{\sqrt{2.73}} = 3.14$ ticks. Out of a total $2^{14}=16384$ ticks, this error of 3.14 ticks is "negligible".
+
+Because this is an SPI encoder, we don't even need to worry about encoder counting! But we must still consider the timing. Each command to the AS5048A is a 16bit command, and the response to the `read` command will be received in response to the _next_ command. All command responses are delayed by one command. How long does one command take? Each command is 16 bits, so with a baud rate of 921600 it will take $16\text{bits}\frac{1s}{921600\text{bit}} = 17.3\mu s$. We will have to do this twice per control loop,so that's 34.6us total. We will simply ignore the result of the first `read` command and use the second.
