@@ -47,7 +47,7 @@ If we read the encoder every 1.5ms, and we are traveling 0.2m/s, given wheel rad
 
 **So, we need a 13 bit encoder on the output shaft if we want to be able to measure speeds within 0.2 and 1m/s at 650Hz with at most 5% error.**
 
-Lets consider what would happen if we put it on the input shaft. We have a gear ratio of 50:1 (the input shaft spins 50 times faster than the output shaft). Solve the following for n: $\frac{0.00337rot \text{(output)}}{1cycle} \frac{50 rot \text{(input)}}{1rot \text{(output)}} \frac{n counts}{1rot} = 20counts/cycle$. If you solve this, n=119*.
+Lets consider what would happen if we put it on the input shaft. We have a gear ratio of 50:1 (the input shaft spins 50 times faster than the output shaft). Solve the following for n: $\frac{0.00337rot \text{(output)}}{1cycle} \frac{50 rot \text{(input)}}{1rot \text{(output)}} \frac{n counts}{1rot} = 20counts/cycle$. If you solve this, n=119.
 
 ** This means we would need an encoder with 119 CPR or more on the input shaft**
 
@@ -55,7 +55,7 @@ Lets figure out how many interrupts will happen per second at 1m/s. $\frac{119co
 
 ### Evaluating The AS5048A as our Encoder
 
-The AS5048A is a 14bit magnetic rotation position sensor. You mount the board a few millimeters from a 5mm dimaeter magnet, and you can read the position via SPI. We must first consider the error on the sensor, which according to the datasheet is 2.73LSB rms. Therefore, the number of ticks it can be off by at any given position is 2^(sqrt(2.73)) = 3.14 ticks :astonished:. Out of a total 2^14=16384 ticks, this error of 3.14 ticks is "negligible".
+The AS5048A is a 14bit magnetic rotation position sensor. You mount the board a few millimeters from a 5mm dimaeter magnet, and you can read the position via SPI. We must first consider the error on the sensor, which according to the datasheet is 2.73LSB rms. Therefore, the number of ticks it can be off by at any given position is $2^{\sqrt{2.73}} = 3.14$ ticks. Out of a total $2^{14}=16384$ ticks, this error of 3.14 ticks is "negligible".
 
 ## Profiling encoder counts
 
@@ -65,9 +65,9 @@ Run the `profile_encoders` program in `real/main` to generate these numbers:
 
 microseconds per count = 0.575us
 
-So, if we want use 119CPR encoders at 0.9m/s how long per control loop will it take?
+So, if we want use 14 bit output-shaft encoders at 0.9m/s how long per control loop will it take to count encoders?
 
-0.9m/s * 1rot/(2*pi*0.0145)m * 1s/650cycle * 50 rot inner/1rot * 119count/1rot inner * 0.575us / 1count = 0.107us per cycle
+$$0.9m/s \frac{1rot}{2\pi0.0145m} \frac{1s}{650cycle} \frac{2^14count}{1rot} \frac{0.575us}{1count} = 0.107us per cycle$$
 
 In other words, it will take 100 *nanoseconds* per control loop to count our encoders at 90cm/s with 119 CPR encoders on the input shaft.
 
