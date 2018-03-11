@@ -7,7 +7,7 @@ I present the results of `cloc` on our code base. To reproduce, go to the docs a
 ```
 
 |File|blank|comment|code|
--------------------------
+|----|-----|-------|----|
 |real/lib/Encoder/Encoder.h|31|155|781|
 |sim/lib/Time.cpp|122|120|511|
 |common/core/AbstractMaze.cpp|63|23|420|
