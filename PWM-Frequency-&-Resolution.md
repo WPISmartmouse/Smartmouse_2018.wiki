@@ -4,8 +4,8 @@ The default PWM Frequency on the teensy is 488.28 Hz ([source](https://www.pjrc.
 
 how to set analog frequency for a motor
 
-    analogWriteFrequency(MOTOR_RIGHT_A, 234375Hz);
-    analogWriteFrequency(MOTOR_RIGHT_B, 234375Hz);
+    analogWriteFrequency(MOTOR_RIGHT_A, 234375);
+    analogWriteFrequency(MOTOR_RIGHT_B, 234375);
 
 ## Resolution
 
