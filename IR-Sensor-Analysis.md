@@ -13,6 +13,8 @@ IR Emitting Diodes:
 |-------------|------------|------------|-----------|
 | VSLY5850 | 850nm | 3 | https://www.vishay.com/docs/83160/vsly5850.pdf |
 | VSLY5940 | 940nm | 3 | https://www.vishay.com/docs/84240/vsly5940.pdf |
+| VSMY2853SL | 850nm | 28 | http://www.vishay.com/docs/83481/vsmy2853sl.pdf |
+
 
 IR Phototransistors:
 
@@ -20,5 +22,8 @@ IR Phototransistors:
 |-------------|------------|------------|-----------|
 | BPW77NB | 850nm | 10 | https://www.vishay.com/docs/81527/bpw77n.pdf |
 | BPV11F | 940nm | 15 | https://www.vishay.com/docs/81505/bpv11f.pdf |
+| **VEMT2023SLX01** | 860nm | 35 | https://www.vishay.com/docs/81527/bpw77n.pdf |
+
+
 
 The 940nm receivers have a day light filter on them, so I think we should use those even though they have a wider half angle.
