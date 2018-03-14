@@ -9,20 +9,20 @@ In order to be able to read our sensors at 650Hz, we can't rely on any packaged 
 
 IR Emitting Diodes:
 
-| Part Number | Wavelength | Half Angle | Datasheet |
-|-------------|------------|------------|-----------|
-| VSLY5850 | 850nm | 3 | https://www.vishay.com/docs/83160/vsly5850.pdf |
-| VSLY5940 | 940nm | 3 | https://www.vishay.com/docs/84240/vsly5940.pdf |
-| **VSMY2853SL** | 850nm | 28 | http://www.vishay.com/docs/83481/vsmy2853sl.pdf |
+| Part Number | Wavelength | Half Angle | Datasheet | Purchasing |
+|-------------|------------|------------|-----------|------------|
+| VSLY5850 | 850nm | 3 | [datasheet](https://www.vishay.com/docs/83160/vsly5850.pdf) | [digikey](https://www.digikey.com/products/en?keywords=VSLY5850) |
+| VSLY5940 | 940nm | 3 | [datasheet](https://www.vishay.com/docs/84240/vsly5940.pdf) | [digikey](https://www.digikey.com/products/en?keywords=VSLY5940) |
+| **VSMY2853SL** | 850nm | 28 | [datasheet](http://www.vishay.com/docs/83481/vsmy2853sl.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VSMY2853SL/VSMY2853SLCT-ND/3984776) |
 
 
 IR Phototransistors:
 
-| Part Number | Wavelength | Half Angle | Datasheet |
-|-------------|------------|------------|-----------|
-| BPW77NB | 850nm | 10 | https://www.vishay.com/docs/81527/bpw77n.pdf |
-| BPV11F | 940nm | 15 | https://www.vishay.com/docs/81505/bpv11f.pdf |
-| **VEMT2023SLX01** | 860nm | 35 | https://www.vishay.com/docs/81527/bpw77n.pdf |
+| Part Number | Wavelength | Half Angle | Datasheet | Purchasing |
+|-------------|------------|------------|-----------|------------|
+| BPW77NB | 850nm | 10 | [datasheet](https://www.vishay.com/docs/81527/bpw77n.pdf) | [digikey](https://www.digikey.com/products/en?keywords=BPW77NB) |
+| BPV11F | 940nm | 15 | [datasheet](https://www.vishay.com/docs/81505/bpv11f.pdf) | [digikey](https://www.digikey.com/products/en?x=0&y=0&lang=en&site=us&KeyWords=BPV11F) |
+| **VEMT2023SLX01** | 860nm | 35 | [datasheet](https://www.vishay.com/docs/81527/bpw77n.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VEMT2023SLX01/VEMT2023SLX01CT-ND/4327678) |
 
 
 
