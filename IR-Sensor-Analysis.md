@@ -35,3 +35,7 @@ BPV11F Receiver
 VSLY5940 Emitter
 
 ![VSLY5940](https://i.imgur.com/p79cF91.png)
+
+## General Circuit Schematic
+
+![IR Circuit](https://cdn.instructables.com/F5J/0M4Y/HVKOI416/F5J0M4YHVKOI416.LARGE.jpg)
