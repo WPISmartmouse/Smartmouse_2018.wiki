@@ -24,6 +24,10 @@ IR Phototransistors:
 | **BPV11F** | 940nm | 15 | [datasheet](https://www.vishay.com/docs/81505/bpv11f.pdf) | [digikey](https://www.digikey.com/products/en?x=0&y=0&lang=en&site=us&KeyWords=BPV11F) |
 | **VEMT2023SLX01** | 860nm | 35 | [datasheet](https://www.vishay.com/docs/81527/bpw77n.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VEMT2023SLX01/VEMT2023SLX01CT-ND/4327678) |
 
+The 940nm receivers have a day light filter on them, so I think we should use those even though they have a wider half angle. These are highlighted in bold
 
-
-The 940nm receivers have a day light filter on them, so I think we should use those even though they have a wider half angle.
+## Beam patterns
+BPV11F Receiver
+[BPV11F](https://i.imgur.com/5e2ITNw.png)
+VSLY5940 Emitter
+[VSLY5940](https://i.imgur.com/p79cF91.png)
