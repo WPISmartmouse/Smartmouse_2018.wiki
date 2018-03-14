@@ -28,6 +28,6 @@ The 940nm receivers have a day light filter on them, so I think we should use th
 
 ## Beam patterns
 BPV11F Receiver
-[BPV11F](https://i.imgur.com/5e2ITNw.png)
+![BPV11F](https://i.imgur.com/5e2ITNw.png)
 VSLY5940 Emitter
-[VSLY5940](https://i.imgur.com/p79cF91.png)
+![VSLY5940](https://i.imgur.com/p79cF91.png)
