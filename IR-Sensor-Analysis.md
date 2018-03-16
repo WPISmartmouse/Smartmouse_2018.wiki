@@ -14,6 +14,7 @@ IR Emitting Diodes:
 | VSLY5850 | 850nm | 3 | [datasheet](https://www.vishay.com/docs/83160/vsly5850.pdf) | [digikey](https://www.digikey.com/products/en?keywords=VSLY5850) |
 | **VSLY5940** | 940nm | 3 | [datasheet](https://www.vishay.com/docs/84240/vsly5940.pdf) | [digikey](https://www.digikey.com/products/en?keywords=VSLY5940) |
 | VSMY2853SL | 850nm | 28 | [datasheet](http://www.vishay.com/docs/83481/vsmy2853sl.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VSMY2853SL/VSMY2853SLCT-ND/3984776) |
+| VSMB2943SLX01 | 940nm | 25 | [datasheet](http://www.vishay.com/docs/83479/vsmb2943slx01.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VSMB2943SLX01/VSMB2943SLX01CT-ND/3984779) |
 
 
 IR Phototransistors:
