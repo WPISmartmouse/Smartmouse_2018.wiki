@@ -12,7 +12,7 @@ IR Emitting Diodes:
 | Part Number | Wavelength | Half Angle | Datasheet | Purchasing |
 |-------------|------------|------------|-----------|------------|
 | VSLY5850 | 850nm | 3 | [datasheet](https://www.vishay.com/docs/83160/vsly5850.pdf) | [digikey](https://www.digikey.com/products/en?keywords=VSLY5850) |
-| **VSLY5940** | 940nm | 3 | [datasheet](https://www.vishay.com/docs/84240/vsly5940.pdf) | [digikey](https://www.digikey.com/products/en?keywords=VSLY5940) |
+| VSLY5940 | 940nm | 3 | [datasheet](https://www.vishay.com/docs/84240/vsly5940.pdf) | [digikey](https://www.digikey.com/products/en?keywords=VSLY5940) |
 | VSMB2943SLX01 | 940nm | 25 | [datasheet](http://www.vishay.com/docs/83479/vsmb2943slx01.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VSMB2943SLX01/VSMB2943SLX01CT-ND/3984779) |
 
 
@@ -21,8 +21,8 @@ IR Phototransistors:
 | Part Number | Wavelength | Half Angle | Datasheet | Purchasing |
 |-------------|------------|------------|-----------|------------|
 | BPW77NB | 850nm | 10 | [datasheet](https://www.vishay.com/docs/81527/bpw77n.pdf) | [digikey](https://www.digikey.com/products/en?keywords=BPW77NB) |
-| **BPV11F** | 940nm | 15 | [datasheet](https://www.vishay.com/docs/81505/bpv11f.pdf) | [digikey](https://www.digikey.com/products/en?x=0&y=0&lang=en&site=us&KeyWords=BPV11F) |
-| **VEMT2023SLX01** | 860nm | 35 | [datasheet](http://www.vishay.com/docs/84166/vemt2023slx01.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VEMT2023SLX01/VEMT2023SLX01CT-ND/4327678) |
+| BPV11F | 940nm | 15 | [datasheet](https://www.vishay.com/docs/81505/bpv11f.pdf) | [digikey](https://www.digikey.com/products/en?x=0&y=0&lang=en&site=us&KeyWords=BPV11F) |
+| VEMT2023SLX01 | 860nm | 35 | [datasheet](http://www.vishay.com/docs/84166/vemt2023slx01.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VEMT2023SLX01/VEMT2023SLX01CT-ND/4327678) |
 
 The 940nm receivers have a day light filter on them, so I think we should use those even though they have a wider half angle. These are highlighted in bold
 
