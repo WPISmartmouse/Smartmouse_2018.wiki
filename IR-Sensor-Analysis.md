@@ -15,7 +15,7 @@ IR Emitting Diodes:
 | VSLY5940 | 940nm | 3 | [datasheet](https://www.vishay.com/docs/84240/vsly5940.pdf) | [digikey](https://www.digikey.com/products/en?keywords=VSLY5940) |
 | VSMB2943SLX01 | 940nm | 25 | [datasheet](http://www.vishay.com/docs/83479/vsmb2943slx01.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VSMB2943SLX01/VSMB2943SLX01CT-ND/3984779) |
 | VSMY2853SL | | | | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VSMY2853SL/VSMY2853SLCT-ND/3984776) |
-| VSLB3948 | 940nm | +-22 | [datasheet](https://www.mouser.com/ds/2/427/vslb3948-710133.pdf) | [Mouser] (https://www.mouser.com/ProductDetail/Vishay-Semiconductors/VSLB3948?qs=%2fha2pyFaduivydJfgw4dmQ2UFLv1CjjqA1X4czFmmu8%3d) |
+| VSLB3948 | 940nm | +-22 | [datasheet](https://www.mouser.com/ds/2/427/vslb3948-710133.pdf) | [Mouser](https://www.mouser.com/ProductDetail/Vishay-Semiconductors/VSLB3948?qs=%2fha2pyFaduivydJfgw4dmQ2UFLv1CjjqA1X4czFmmu8%3d) |
  
 
 
