@@ -29,6 +29,10 @@ IR Phototransistors:
 | BPW77NB | 850nm | 10 | [datasheet](https://www.vishay.com/docs/81527/bpw77n.pdf) | [digikey](https://www.digikey.com/products/en?keywords=BPW77NB) |
 | BPV11F | 940nm | 15 | [datasheet](https://www.vishay.com/docs/81505/bpv11f.pdf) | [digikey](https://www.digikey.com/products/en?x=0&y=0&lang=en&site=us&KeyWords=BPV11F) |
 | VEMT2023SLX01 | 860nm | 35 | [datasheet](http://www.vishay.com/docs/84166/vemt2023slx01.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VEMT2023SLX01/VEMT2023SLX01CT-ND/4327678) |
+| TEFT4300 (3mm) | 940nm | +-30 | [datasheet](http://www.vishay.com/docs/81549/teft4300.pdf) | |
+| LTR-209 (3mm) | 940nm | +-8 | [datasheet](https://www.mouser.com/ds/2/239/LTR-2091-1175506.pdf) | [Mouser](https://www.mouser.com/ProductDetail/Lite-On/LTR-209?qs=%2fha2pyFadui4X6Gikg5n2jTNwIpnSZ2hJE%2fy3UCMKko%3d) | 
+| LTR-4206E | 940nm | +-10 | [datasheet](http://optoelectronics.liteon.com/upload/download/DS-50-92-0073/R4206E.pdf) | [digikey](https://www.digikey.com/product-detail/en/lite-on-inc/LTR-4206E/160-1030-ND/121710) |
+
 
 The 940nm receivers have a day light filter on them, so I think we should use those even though they have a wider half angle. These are highlighted in bold
 
