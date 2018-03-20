@@ -15,7 +15,9 @@ IR Emitting Diodes:
 | VSLY5940 | 940nm | 3 | [datasheet](https://www.vishay.com/docs/84240/vsly5940.pdf) | [digikey](https://www.digikey.com/products/en?keywords=VSLY5940) |
 | VSMB2943SLX01 | 940nm | 25 | [datasheet](http://www.vishay.com/docs/83479/vsmb2943slx01.pdf) | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VSMB2943SLX01/VSMB2943SLX01CT-ND/3984779) |
 | VSMY2853SL | | | | [digikey](https://www.digikey.com/product-detail/en/vishay-semiconductor-opto-division/VSMY2853SL/VSMY2853SLCT-ND/3984776) |
-| VSLB3948 | 940nm | +-22 | [datasheet](https://www.mouser.com/ds/2/427/vslb3948-710133.pdf) | [Mouser](https://www.mouser.com/ProductDetail/Vishay-Semiconductors/VSLB3948?qs=%2fha2pyFaduivydJfgw4dmQ2UFLv1CjjqA1X4czFmmu8%3d) |
+| VSLB3940 | 940nm | +-22 | [datasheet](https://www.mouser.com/ds/2/427/vslb3940-247523.pdf) | [Mouser](https://www.mouser.com/ProductDetail/Vishay-Semiconductors/VSLB3940?qs=sGAEpiMZZMvaelWNQAznkWcF%252b%2fuav1%2fR) |
+| TSAL6100 | 940 | +-10 | [datasheet](https://www.mouser.com/ds/2/427/tsal6100-279822.pdf) | [Mouser](https://www.mouser.com/ProductDetail/Vishay-Semiconductors/TSAL6100?qs=%2fha2pyFaduj%2fJL3tKoykt1DmG6InivWu%252bespx9W6Bw4%3d)
+| TSUS5402 | 950 | +-22 | [datasheet](https://www.mouser.com/ds/2/427/tsus5400-777297.pdf) | [Mouser](https://www.mouser.com/ProductDetail/Vishay-Semiconductors/TSUS5402?qs=%2fha2pyFadujbTwHCd%2foGs%2fJT0%2fkjPLAsF1ELJPeYheg%3d)|
  
 
 
