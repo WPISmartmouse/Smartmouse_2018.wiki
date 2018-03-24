@@ -37,3 +37,7 @@ In other words, it will take 127 microseconds per control loop to count our enco
 The AS5048A is a 14bit magnetic rotation position sensor. You mount the board a few millimeters from a 5mm dimaeter magnet, and you can read the position via SPI. We must first consider the error on the sensor, which according to the datasheet is 2.73LSB rms. Therefore, the number of ticks it can be off by at any given position is $2^{\sqrt{2.73}} = 3.14$ ticks. Out of a total $2^{14}=16384$ ticks, this error of 3.14 ticks is "negligible".
 
 Because this is an SPI encoder, we don't even need to worry about encoder counting! But we must still consider the timing. Each command to the AS5048A is a 16bit command, and the response to the `read` command will be received in response to the _next_ command. All command responses are delayed by one command. How long does one command take? Each command is 16 bits, so with a baud rate of 921600 it will take $16\text{bits}\frac{1s}{921600\text{bit}} = 17.3\mu s$. We will have to do this twice per control loop,so that's 34.6us total. We will simply ignore the result of the first `read` command and use the second.
+
+# Testing the Real AS4058A
+
+We observe $\pm4.5$ of ADV values of noise, which is $log_2(4.5)^2 = 4.70857$ LSB rms. This is just slightly higher than the datasheet reports, which means it's slightly less accurate than expected.
