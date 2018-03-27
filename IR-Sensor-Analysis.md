@@ -50,3 +50,14 @@ VSLY5940 Emitter
 ## General Circuit Schematic
 
 ![IR Circuit](https://cdn.instructables.com/F5J/0M4Y/HVKOI416/F5J0M4YHVKOI416.LARGE.jpg)
+
+
+### Choosing the resistor value
+
+For the phototransistor side, there is a resistor (R1 on the 2018 sensor board) which adjusts the sensitivity. 
+
+[This source](http://www.onsemi.com/pub/Collateral/AN-3005-D.PDF) offers this equation:
+
+$$ V_{cc} > R_1 * I_{cc} $$
+
+The datasheet for the LTR-209 lists the "On State Collector Current" as 4ma typical--which I think means the $I_{cc}$ from above. our $V_{cc}$ should be 3.3v. So that means $R_1$ should be less than $\frac{3.3}{0.004}=825\Omega$
