@@ -60,4 +60,13 @@ For the phototransistor side, there is a resistor (R1 on the 2018 sensor board) 
 
 $$ V_{cc} > R_1 * I_{cc} $$
 
-The datasheet for the LTR-209 lists the "On State Collector Current" as 4ma typical--which I think means the $I_{cc}$ from above. our $V_{cc}$ should be 3.3v. So that means $R_1$ should be less than $\frac{3.3}{0.004}=825\Omega$. The lower R1 is, the higher sensitivity will be. In our first attempt we made $R_1$ 169\Omega$. This only gave use a range of 19 to 45 ADC values.
+The datasheet for the LTR-209 lists the "On State Collector Current" as 4ma typical--which I think means the $I_{cc}$ from above. our $V_{cc}$ should be 3.3v. So that means $R_1$ should be less than $\frac{3.3}{0.004}=825\Omega$. The lower R1 is, the higher sensitivity will be. We picked $360\Omega$ for our testing.
+
+### Testing with $360\Omega$ R1
+
+We built two sensors and mounted them to a 3d printed part which positions them a repeatable and known distance to a flat surface.
+
+|Sensor Board Letter|Mean ADC Value over 50 samples|
+|-------------------|---------|
+|A|116.56|
+|B|351.72|
