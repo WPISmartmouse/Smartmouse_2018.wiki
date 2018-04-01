@@ -13,14 +13,14 @@ Since we are now just using diodes and phototransistors, we need to think to cal
 |I|no on the robot|
 
 
-I took readings every 5 mm with a jig and fit a power model $a*x^b+c$ to the data. These are the results.
+I took readings every 5 mm with a jig and fit a power model $a*x^b+c$ to the data. These are the results averaging ten samples per distance, and a few different trials 
 
-|sensor|a|b|c|
-|-|-|-|-|
-|B|-156.679419|0.000347|157.095853|
-|A|-155.561584|0.000248|155.877351|
-|F|-189.857415|0.000201|190.178825|
-|E|-171.331527|0.000333|171.775895|
-|G|-197.062215|0.000213|197.406133|
-|D|-201.137667|0.000176|201.437142|
-|H|-205.447401|0.000193|205.797144|
+|sensor|a|b|
+|------|-|-|
+|D|179.709710|0.000190|
+|A|179.682757|0.000215|
+|B|179.576891|0.000309|
+|E|179.562822|0.000313|
+|G|179.632758|0.000246|
+|H|179.633687|0.000254|
+|F|179.682719|0.000210|
