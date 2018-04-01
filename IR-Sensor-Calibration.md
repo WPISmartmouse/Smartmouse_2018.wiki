@@ -27,3 +27,5 @@ I took readings every 5 mm with a jig and fit a power model $a*x^b+c$ to the dat
 |G|179.632758|0.000246|
 |H|179.633687|0.000254|
 |F|179.682719|0.000210|
+
+Based on the extensive testing I did in different lighting conditions, we _do_ need to model each sensor separately. If we do this, and we can model the reflectivity of the material we can expect ~5mm accuracy from each sensor
