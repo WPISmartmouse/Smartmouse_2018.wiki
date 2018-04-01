@@ -13,7 +13,10 @@ Since we are now just using diodes and phototransistors, we need to think to cal
 |I|no on the robot|
 
 
-I took readings every 5 mm with a jig and fit a power model $a*x^b+c$ to the data. These are the results averaging ten samples per distance, and a few different trials 
+I took readings every 5 mm with a jig and fit a power model $a*x^b+c$ to the data. These are the results averaging ten samples per distance, and a few different trials. You can reproduce these results with this command:
+
+    cd docs/ir_sensor_testing
+    cat no_outliers.txt | xargs ./compute_calibration_parameters.py --logs
 
 |sensor|a|b|
 |------|-|-|
